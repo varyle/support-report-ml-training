@@ -1,0 +1,47 @@
+# Fichiers et dossiers Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+.env
+.venv
+env/
+venv/
+
+# VS Code
+.vscode/
+.history/
+
+# Logs et fichiers temporaires
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Cache tests
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Autres
+.mypy_cache/
+__pypackages__/
+
+# specfic
+data/
+models/
